@@ -40,3 +40,7 @@ first. A destroy fails by default, so nothing paid ends by accident: set
 `scripts/validate.sh <provider source folder>` builds the provider, then runs
 `terraform fmt -check` and `terraform validate` on every example. It needs Go,
 and orders nothing.
+
+## Licence
+
+[Mozilla Public License 2.0](LICENSE).
